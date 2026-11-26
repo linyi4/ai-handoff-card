@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 本机自用、不进仓库
+说明.md
+交接卡.md
+示例-*.md
+_shot*.png
